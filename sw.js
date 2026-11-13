@@ -1,6 +1,6 @@
 /* Service worker de Kids Learn: la app funciona sin conexión. El plugin de compilación (pwa/plugin.ts) rellena las dos marcas. */
-const VERSION = 'o5q681';
-const PRECACHE = ["assets/art-BdvZJrUA.js","assets/breakout-scene-DtHJNbd_.js","assets/browser-sql-XUU0twEQ.js","assets/catch-stars-scene-DMNb5NYU.js","assets/index-CayXSskH.css","assets/index-XAP6ivo9.js","assets/sql-wasm-C1D_RJuy.wasm","assets/tauri-sql-B8Ta_Dar.js","fonts/OpenMoji-color.woff2","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
+const VERSION = '5b3ccp';
+const PRECACHE = ["assets/arena-scene-dZB0tHRq.js","assets/art-B-rJpkZr.js","assets/blocks-scene-BBfNcCUh.js","assets/breakout-scene-DbEAc0ZW.js","assets/browser-sql-eSpcag2r.js","assets/catch-stars-scene-DjEsgVOa.js","assets/index-BPhyDDRJ.css","assets/index-D6ZcMz8m.js","assets/kart-scene-C8F8LaOb.js","assets/memory-scene-NYOHlkee.js","assets/merge-scene-0RyD8boE.js","assets/platform-scene-BS-gFo6-.js","assets/runner-scene-DhskQ5hX.js","assets/sql-wasm-C1D_RJuy.wasm","assets/tauri-sql-B8Ta_Dar.js","fonts/OpenMoji-color.woff2","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
 const CORE = `kids-learn-core-${VERSION}`;
 /** Modelos de voz: pesan ~80 MB, se guardan la primera vez que se usan y no se borran al actualizar. */
 const MODELS = 'kids-learn-models-v1';
