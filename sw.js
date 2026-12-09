@@ -1,6 +1,6 @@
 /* Service worker de Kids Learn: la app funciona sin conexión. El plugin de compilación (pwa/plugin.ts) rellena las dos marcas. */
-const VERSION = '5b3ccp';
-const PRECACHE = ["assets/arena-scene-dZB0tHRq.js","assets/art-B-rJpkZr.js","assets/blocks-scene-BBfNcCUh.js","assets/breakout-scene-DbEAc0ZW.js","assets/browser-sql-eSpcag2r.js","assets/catch-stars-scene-DjEsgVOa.js","assets/index-BPhyDDRJ.css","assets/index-D6ZcMz8m.js","assets/kart-scene-C8F8LaOb.js","assets/memory-scene-NYOHlkee.js","assets/merge-scene-0RyD8boE.js","assets/platform-scene-BS-gFo6-.js","assets/runner-scene-DhskQ5hX.js","assets/sql-wasm-C1D_RJuy.wasm","assets/tauri-sql-B8Ta_Dar.js","fonts/OpenMoji-color.woff2","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
+const VERSION = '1ol88ex';
+const PRECACHE = ["assets/arena-scene-CrEt646A.js","assets/art-D3ZvthPw.js","assets/blocks-scene-B5gFUurn.js","assets/breakout-scene-DZHz8W17.js","assets/browser-sql-DiDrW_Q5.js","assets/catch-stars-scene-5cTA0bFe.js","assets/core-Cre-Ek2L.js","assets/index-BPhyDDRJ.css","assets/index-O4h_qklE.js","assets/kart-scene-DqOvrqy1.js","assets/memory-scene-DiqH66bc.js","assets/merge-scene-BWCvi9G8.js","assets/platform-scene-C4n62_Hr.js","assets/runner-scene-DAjJHil4.js","assets/sql-wasm-C1D_RJuy.wasm","assets/tauri-sql-BG0fQqAk.js","assets/window-BgwnYwZd.js","fonts/OpenMoji-color.woff2","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
 const CORE = `kids-learn-core-${VERSION}`;
 /** Modelos de voz: pesan ~80 MB, se guardan la primera vez que se usan y no se borran al actualizar. */
 const MODELS = 'kids-learn-models-v1';
